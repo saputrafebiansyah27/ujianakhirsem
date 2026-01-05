@@ -1,0 +1,122 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.banner {
+    background: #000;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.banner-image {
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+
+.menu {
+    background: #444;
+    text-align: center;
+    padding: 10px;
+}
+
+.menu a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+.content {
+    padding: 20px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.product {
+    background-color: rgb(235, 233, 240);
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+}
+
+.product img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.product h3 {
+    margin: 1rem 0 0.5rem;
+    color: var(--dark-text);
+}
+
+.product p {
+    font-weight: bold;
+    color: var(--accent-red);
+    margin-bottom: 1rem;
+}
+
+.add-to-wishlist {
+    background-color: var(--primary-orange);
+    color: rgb(51, 21, 224);
+    border: blue;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.add-to-wishlist:hover {
+    background-color: var(--accent-red);
+}
+
+.buy-now {
+    background-color: var(--accent-red);
+    color: rgb(51, 21, 224);
+    border: blue;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 0.5rem;
+    width: 100%;
+}
+
+.buy-now:hover {
+    background-color: #b91c1c;
+}
+
+
+.gallery img {
+    width: 400px;
+    margin: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+}
+
+footer {
+    background: #000;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
